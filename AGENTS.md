@@ -1,6 +1,6 @@
 # Repository maintenance rules
 
-This repository follows the [perix-ai common development rules](https://github.com/perix-ai/conventions/blob/main/development-rules.md)
+This repository follows the [perix-ai common development rules](https://github.com/perix-ai/chord/blob/main/development-rules.md)
 (written in Chinese). English is the canonical language for this repository's
 governing documents; see *Documentation languages* below. The rules here are
 specific to this repository and do not repeat the common ones.

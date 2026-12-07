@@ -1289,3 +1289,7 @@
 - 裁剪源码与 `third_party` 快照的一致性已由 `verify:upstream-identity` 校验（R07）；
 - R24 时 UI 闭包仍从注册表打包；R25–R29 已把实际运行时闭包裁入固定来源树，
   删除全部 DSH registry 依赖并以发布物扫描锁定边界（决策 D04、D05）。
+
+## 组织开发规则
+
+- [x] 2026-12-06 将根目录 `AGENTS.md` 的通用开发规则引用迁到 Chord。已核对目标文件并通过 `npm run verify:docs` 和 `git diff --check`。
